@@ -1,105 +1,101 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>BOONStream website</title>
-        <link rel="stylesheet" href="style.css">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BOONStream — the official CeejayBoon400 hub for music, updates, collaborations and social links.">
+  <title>BOONStream | CeejayBoon400</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="BOONStream home"><span>BOON</span>Stream</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#music">Music</a>
+        <a href="#platforms">Platforms</a>
+        <a href="supportpage.html">Support</a>
+        <a href="collab.html" class="nav-cta">Collaborate</a>
+      </div>
+    </nav>
+  </header>
 
-    </head>
-
-    <body>
-        <nav>
-            <ul class="float" id="dropdownClick">
-                <li><a href="supportpage.html">Support</a></li>
-                <li><a href="otherServices">Other Services</a></li>
-                <li class="floatright"><a href="collab.html">Collaborate</a></li>
-                <li class="dropdownIcon"><a href="javascript:void(0);"onclick="dropdownMenu()">&#9776;</a></li>
-            </ul>
-        </nav>
-        <h1>BOONStream</h1>
-        <br>
-        <br>
-        <div class="para">
-            <p>See all latest updates from CeejayBoon here on BOONSream. </p>
-        <p class="inlink">You can also easily reach out for Collaborations with Ceejay officially through this website by clicking on <a href="collab.html">Collaborate</a> you will be directed to a private messanger where you can interact with CeejayBoon directly.</p>
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">THE OFFICIAL CE EJAYBOON400 HUB</p>
+        <h1>Welcome to <span>BOONStream.</span></h1>
+        <p class="hero-text">Music, updates, releases and direct connections — everything CeejayBoon400 in one place.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#music">Listen now <span>↗</span></a>
+          <a class="button ghost" href="collab.html">Work with Ceejay</a>
         </div>
-        
-         <h2>check me out on these platforms:</h2>
+        <div class="hero-meta"><span class="status-dot"></span> Independent artist • Music • Culture • Creativity</div>
+      </div>
+      <div class="hero-mark" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="boon-mark"><span>400</span><small>BOON</small></div>
+      </div>
+    </section>
 
-        <div class="row">
+    <section class="intro container">
+      <div class="section-kicker">01 / ABOUT BOONSTREAM</div>
+      <div class="intro-grid">
+        <h2>Your direct line to the <span>BOON</span> universe.</h2>
+        <p>BOONStream was built to give fans and collaborators a quick, official way to find CeejayBoon400's music, content and latest updates — without having to search across the internet.</p>
+      </div>
+    </section>
 
-            <div class="col-3">
-                <a href="apple">  <img src="applemusic.webp" alt=""> <br> <br> Apple Music</a>
-            </div>
-            <div class="col-6"> 
-                <a href="spotify"> <img src="spotify.jpg" alt=""> <br> <br> Spotify</a>
-            </div>
-            <div class="col-3">
-                <a href="https://audiomack.com/ceejayboon/songs"> <img src="audiomack.png" alt=""> <br> <br> Audiomack</a>
-            </div>
-
+    <section class="music-section container" id="music">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / FEATURED RELEASE</div><h2>Let's Go Puzling</h2></div>
+        <span class="release-tag">DEBUT ALBUM</span>
+      </div>
+      <div class="album-card">
+        <div class="album-art"><div class="album-glow"></div><span>CEEJAY<br>BOON<span class="tiny">400</span></span></div>
+        <div class="album-info">
+          <p class="eyebrow">STREAM THE RELEASE</p>
+          <h3>Let’s Go Puzling</h3>
+          <p>Press play and explore the debut album on Audiomack.</p>
+          <a class="button primary" href="https://audiomack.com/ceejayboon/album/lets-go-puzling" target="_blank" rel="noopener">Open on Audiomack ↗</a>
         </div>
-        <div class="row">
+      </div>
+      <div class="player-wrap">
+        <iframe src="https://audiomack.com/embed/ceejayboon/album/lets-go-puzling" loading="lazy" scrolling="no" frameborder="0" title="Let's Go Puzling on Audiomack"></iframe>
+      </div>
+    </section>
 
-            <div class="col-3">
-                <a href="https://www.instagram.com/ceejayboon?igsh=czA1bnRpeWJjcWkz&utm_source=qr"> <img src="instagram.png" alt=""> <br> <br>  instagram</a>
-            </div>
-            <div class="col-6"> 
-                <a href="https://www.tiktok.com/@ceejayboon400?_r=1&_t=ZS-98bNp6xmZSH"> <img src="tiktok.webp" alt=""><br> <br> Tiktok</a>
-            </div>
-            <div class="col-3">
-                <a href="https://www.youtube.com/@Ceejayboon400"> <img src="youtube.webp" alt=""><br> <br> Youtube</a>
-            </div>
+    <section class="platform-section container" id="platforms">
+      <div class="section-kicker">03 / CONNECT</div>
+      <div class="section-heading compact"><div><h2>Find Ceejay everywhere.</h2></div><p>Pick your platform.</p></div>
+      <div class="platform-grid">
+        <a class="platform-card" href="apple" target="_blank" rel="noopener"><img src="applemusic.webp" alt="Apple Music"><span>Apple Music</span><b>↗</b></a>
+        <a class="platform-card" href="spotify" target="_blank" rel="noopener"><img src="spotify.jpg" alt="Spotify"><span>Spotify</span><b>↗</b></a>
+        <a class="platform-card" href="https://audiomack.com/ceejayboon/songs" target="_blank" rel="noopener"><img src="audiomack.png" alt="Audiomack"><span>Audiomack</span><b>↗</b></a>
+        <a class="platform-card" href="https://www.instagram.com/ceejayboon" target="_blank" rel="noopener"><img src="instagram.png" alt="Instagram"><span>Instagram</span><b>↗</b></a>
+        <a class="platform-card" href="https://www.tiktok.com/@ceejayboon400" target="_blank" rel="noopener"><img src="tiktok.webp" alt="TikTok"><span>TikTok</span><b>↗</b></a>
+        <a class="platform-card" href="https://www.youtube.com/@Ceejayboon400" target="_blank" rel="noopener"><img src="youtube.webp" alt="YouTube"><span>YouTube</span><b>↗</b></a>
+        <a class="platform-card" href="https://www.bandlab.com/ceejayboon400" target="_blank" rel="noopener"><img src="bandlab.png" alt="BandLab"><span>BandLab</span><b>↗</b></a>
+        <a class="platform-card" href="https://t.me/" target="_blank" rel="noopener"><img src="telegram.webp" alt="Telegram"><span>Telegram</span><b>↗</b></a>
+      </div>
+    </section>
 
-        </div class="col-3">
+    <section class="collab-banner container">
+      <div><div class="section-kicker">04 / COLLABORATE</div><h2>Have an idea?<br><span>Let's build it.</span></h2></div>
+      <div><p>For music, creative projects, bookings and collaborations, use the official BOONStream contact page.</p><a class="button light" href="collab.html">Start a collaboration ↗</a></div>
+    </section>
+  </main>
 
-        
-        <div class="album">
-            <h2>Debute Album on Audiomack:</h2>
-            <iframe src="https://audiomack.com//embed/ceejayboon/album/lets-go-puzling" scrolling="no" width="100%" height="400" frameborder="0" title="Let’s Go Puzling"></iframe>
-        </div>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-
-        <script>
-          function dropdownMenu() {
-           var x = document.getElementById("dropdownClick");
-          if (x.className === "float") {
-             x.className += " responsive";
-        } else {
-          x.className = "float";
-        }
-        }
-        </script>
-        <footer>
-            <div class="row">
-                <div class="col-3">
-                    <h1 class="foot-h1">Sponsors</h1>
-                    <ul class="sponsors">
-                        <li><a  href="Audiomack">Audiomack</a></li>
-                        <li><a  href="Instagram">Instagram</a></li>
-                        <li><a  href="Apple">Apple</a></li>
-                        <li><a  href="Youtube">Youtube</a></li>
-                        <li><a  href="OPay">OPay</a></li>
-                    </ul>
-                </div>
-                 <div class="col-3">
-                    <h1 class="foot-h1">company</h1>
-                    <ul>
-                        <li>About</li>
-                        <li>Services</li>
-                        <li>Booking</li>
-                    </ul>
-                </div>
-                <div class="col-6">
-                    <p>This Website was made to give people and fans from all over the world a quick and easy access to any and all posts, contents and updates from <b>CeejayBoon400</b>. please feel free to always visit this website to check for updates.</p>
-                    <p>From <b>CeejayBoon400: </b>"Thanks for the love and support. Please stay tuned in, i have more to share."</p>
-
-                </div>
-            </div>
-        </footer>
-    </body>
-</html> 
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="index.html"><span>BOON</span>Stream</a><p>The official online home of CeejayBoon400.</p></div>
+      <div><h3>Explore</h3><a href="#music">Music</a><a href="#platforms">Platforms</a><a href="supportpage.html">Support</a><a href="collab.html">Collaborate</a></div>
+      <div><h3>Message</h3><p>“Thanks for the love and support. Please stay tuned in, I have more to share.”</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> CeejayBoon400</span><span>BOONStream</span></div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
